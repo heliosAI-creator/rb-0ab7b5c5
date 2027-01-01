@@ -36,23 +36,29 @@
 </header>
 
     <section class="grp">
-      <h2>64초 9:16 3D 프리비즈 v8 — 21컷 완본 &amp; 칠천량식 단색 공·원기둥 백모판 (독립 QA 8/8 PASS · SHIP · 0크레딧)</h2>
+      <h2>실영상 파일럿 #1 — S13A (드리미나 HappyWan 옴니 · 9:16 720P · 5초 · 150 cr · 잔액 783 cr)</h2>
       <div class="vpair">
         <div class="vwrap">
-          <div class="vtitle">① 연출·타이밍 검수용 (21컷 자막·HUD·가이드 SFX · 64.0s)</div>
-          <video controls playsinline preload="metadata" src="previs_v8_hud.mp4"></video>
-          <div class="vlinks"><a href="previs_v8_hud.mp4" target="_blank">자막·HUD 완본 MP4 열기</a></div>
+          <div class="vtitle">★ 실영상 파일럿 #1 결과 (S13A · 5.06s · 오디오 포함)</div>
+          <video controls playsinline preload="metadata" src="pilot_s13a_v1.mp4"></video>
+          <div class="vlinks"><a href="pilot_s13a_v1.mp4" target="_blank">S13A 파일럿 MP4 원본 열기</a></div>
         </div>
         <div class="vwrap">
-          <div class="vtitle">② AI 해피완 투입용 단색 공·원기둥 백모 (팔다리·무기·조명 제거 · 21컷 개별 클립 완비)</div>
+          <div class="vtitle">비교 기준 · 프리비즈 v8 단색 원기둥 백모 (64.0s)</div>
           <video controls playsinline preload="metadata" src="previs_v8_clay.mp4"></video>
           <div class="vlinks"><a href="previs_v8_clay.mp4" target="_blank">단색 원기둥 백모 MP4 열기</a></div>
         </div>
+        <div class="vwrap">
+          <div class="vtitle">전체 연출 기준 · 프리비즈 v8 자막·HUD 완본 (64.0s)</div>
+          <video controls playsinline preload="metadata" src="previs_v8_hud.mp4"></video>
+          <div class="vlinks"><a href="previs_v8_hud.mp4" target="_blank">자막·HUD 완본 MP4 열기</a></div>
+        </div>
       </div>
       <div class="callout">
-        <b>칠천량 1/1~1/2 해피완 실전 검증 반영 내역:</b><br>
-        • <b>v7 결함 5건 전수 교정</b>: ① 누락 4컷(<code>S04A</code>·<code>S10A</code>·<code>S11B</code>·<code>S13A</code>) 추가 ② <code>S13</code>(오크)→<code>S12</code>(고룡 강림) 정순 교정 ③ <code>S14·S15</code> 4영웅 진형 좌표 완전 고정 &amp; 이순신 기 구슬 위치 보정 ④ <code>S11</code> 모루·망치 제거 &amp; 4영웅 전원 프레임 수용 ⑤ <code>S16</code> 극로우앵글 고룡 상단 웅장화·하향 브레스 교정.<br>
-        • <b>해피완 투입 원칙</b>: 관절 인형 프리비즈 금지 → 동선 컷만 <b>단색 공·원기둥(<code>yuv420p/tv</code>)</b> 투입, 근접/1인칭 무기 컷은 <b>프리비즈 없이 2K 스틸+시트 단독</b>, 본격 생성 전 <b>1컷씩 파일럿 검증(최대 3컷)</b> 진행.
+        <b>독립 교차 QA 판정 (S13A 파일럿 #1): REWORK (비주얼·모션 대성공 / 지원 빔·진형 2건 교정 필요)</b><br>
+        • <b>PASS (대성공)</b>: 단색 원기둥 100% 소멸·AAA급 UE5 PBR 질감 · 모루 쿵! 낙하+흙먼지 충격파 · 토르급 사각 룬 망치 5초 내내 완벽 유지 · 4영웅 전원 정체성·체급 유지 및 비동기 전투 · 오크 단독(용 미등장).<br>
+        • <b>적발 결함 2건</b>: ① 모루 타격 순간(<code>2.55s</code>·<code>4.10s</code>) <b>직선 레이저 빔</b> 발생 + 4영웅 전원 바닥 청색 링 상시 점등 ② <code>CUT_S13A</code>(1×4 일렬)가 백모(2×2)를 덮어씀.<br>
+        • <b>파일럿 #2 개선안</b>: AI는 <b>모루 타격 불티+4영웅 전투만</b> 깨끗하게 뽑고(백모 육각 그리드·빔 제거), <b>포물선 지원 궤적+대상 영웅 1인 바닥 선택 링 싱크</b>는 로컬 Blender/Python 후합성(0크레딧)으로 100% 정확히 얹는 방식 강력 추천!
       </div>
     </section>
     
